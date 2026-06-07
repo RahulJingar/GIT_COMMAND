@@ -1,0 +1,35 @@
+GIT:
+What is Git??
+GIT is a version control system. * saves history of changes *revert to prior versions * merge work from multiple collaborators
+
+Git origin story:
+Linux by Linus Torvalds is a big open-source software project started in the 90s.
+The creator had people emailing him asking him to change things, so he invented Git so they could do it themselves.
+
+Linus then became known as the time lord.
+
+Git tips and tricks:
+Commit early and often.
+Saving every 5 minutes with descriptive commit messages is important.
+Good commit messages are specific and written in the imperative ( for more formatting best practices: http://tbaggery.com/2008/04/19/a-note-about-git-commit-messages.html).
+Could your team members work with your commit message?
+Don't put git repos inside of git repos.
+DEFINE repository:
+A repository is a directory (aka folder) where you are saving all the code files for any given project.  
+First, you make a folder and then use git init to make it into a git repository.
+Branching
+"On branch master" (means on the main project, not a side branch)
+to add to main branch use -m
+to add to side branch use -t
+Git commands to type in terminal:
+git init (initializes repository (tells git to look for files in this folder))
+ONCE PER PROJECT
+git add . (stages files for a commit; the dot adds all files in the directory)
+git commit -m "comment" (creates a commit aka save. This is a save command in git; save often and frequently to track your changes)
+the -m commits to the master branch, e.g. the main branch
+git log (shows history of changes made by all contributing members)
+git status (shows you whats added ("staged") but not yet committed, and tells you if any files have changed since last commit)
+git commit -am "comment" (adds and commits in one step)
+git add -u (tells commit to remove files you've deleted)
+git push origin master (sends updates to github)
+git pull origin master (pulls updates from github)
